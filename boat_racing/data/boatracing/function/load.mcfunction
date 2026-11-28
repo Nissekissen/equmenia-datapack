@@ -11,6 +11,7 @@ scoreboard objectives add br_id dummy
 
 scoreboard objectives add br_practice dummy
 scoreboard objectives add br_menu_hold dummy
+scoreboard objectives add br_left custom:leave_game
 
 scoreboard objectives add br_split1 dummy
 scoreboard objectives add br_split2 dummy

@@ -1,3 +1,6 @@
+# players who disconnected and came back (must run before anything that teleports)
+execute as @a[scores={br_left=1..}] run function boatracing:player/rejoin
+
 # players with no checkpoint score yet (e.g. joined late) start at 0
 execute as @a unless score @s checkpoint matches 0.. run scoreboard players set @s checkpoint 0
 execute as @a unless score @s br_practice matches 0.. run scoreboard players set @s br_practice 0
